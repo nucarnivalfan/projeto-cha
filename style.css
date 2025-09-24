@@ -1,0 +1,46 @@
+*{
+    margin: 0%;
+    padding: 1%;
+    box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #b8e6d3;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(91, 134, 120);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+#banner img{
+width: 100%;
+
+}
+ul li a:hover{
+  color: rgb(61, 141, 105); 
+  background-color: rgb(166, 219, 203);   
+}
+  .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .grid img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+.grid img:hover{
+  width: 100px;
+}
